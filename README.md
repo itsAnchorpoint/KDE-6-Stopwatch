@@ -3,7 +3,7 @@
 A customizable stopwatch widget for KDE Plasma 6.
 
 <div align="center">
-![Stopwatch widget on panel](screenshots/stopwatch.png)
+<img src="screenshots/stopwatch.png" alt="Stopwatch widget on panel">
 </div>
 
 ## Key Features
