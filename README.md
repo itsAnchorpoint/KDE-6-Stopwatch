@@ -12,7 +12,7 @@ A customizable stopwatch widget for KDE Plasma 6.
 - Configurable colors for stopped, running, and paused states
 - Customizable font size, family, weight and widget height
 - Configurable time intervals for quick time addition/subtraction
-- State persistence across system restarts
+- State persistence across system and shell restarts
 - Dynamic width adjustment based on elapsed time
 - Supports English 🇺🇸 and Russian 🇷🇺 languages
 
