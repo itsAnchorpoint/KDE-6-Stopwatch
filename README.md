@@ -16,10 +16,6 @@ A customizable stopwatch widget for KDE Plasma 6.
 - Dynamic width adjustment based on elapsed time
 - Supports English 🇺🇸 and Russian 🇷🇺 languages
 
-![Stopwatch configuration](screenshots/stopwatch_settings.png)
-
-![Stopwatch intervals configuration](screenshots/stopwatch_settings_intervals.png)
-
 ## Installation from KDE Store
 
 1. Right-click on the Plasma panel or desktop
@@ -48,6 +44,10 @@ Right-click on the widget and select "Configure Stopwatch" to access settings:
 - **Colors**: Set colors for stopped, running, and paused states
 - **Appearance**: Adjust border radius, font size, font family, font weight, and widget height
 - **Time Intervals**: Configure custom intervals for adding or subtracting time
+
+![Stopwatch configuration](screenshots/stopwatch_settings.png)
+
+![Stopwatch intervals configuration](screenshots/stopwatch_settings_intervals.png)
 
 ## Usage
 
