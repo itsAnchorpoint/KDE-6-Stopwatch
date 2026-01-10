@@ -2,6 +2,10 @@
 
 A customizable stopwatch widget for KDE Plasma 6.
 
+<div align="center">
+![Stopwatch widget on panel](screenshots/stopwatch.png)
+</div>
+
 ## Key Features
 
 - Start, pause, and reset functionality
@@ -10,8 +14,6 @@ A customizable stopwatch widget for KDE Plasma 6.
 - Configurable time intervals for quick time addition/subtraction
 - State persistence across system restarts
 - Dynamic width adjustment based on elapsed time
-
-![Stopwatch widget on panel](screenshots/stopwatch.png)
 
 ![Stopwatch configuration](screenshots/stopwatch_settings.png)
 
