@@ -1,0 +1,13 @@
+[General]
+stoppedColor=#36393f
+runningColor=#079714
+pausedColor=#ab7b04
+borderRadius=16
+fontSize=12
+fontFamily=
+fontWeight=50
+height=27
+addIntervals=300,900,1800,3600
+subtractIntervals=300,900,1800,3600
+savedElapsedTime=0
+wasRunning=false

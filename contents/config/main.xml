@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="stoppedColor" type="String"/>
+    <entry name="runningColor" type="String"/>
+    <entry name="pausedColor" type="String"/>
+    <entry name="borderRadius" type="Int"/>
+    <entry name="fontSize" type="Int"/>
+    <entry name="fontFamily" type="String"/>
+    <entry name="fontWeight" type="Int"/>
+    <entry name="height" type="Int"/>
+    <entry name="addIntervals" type="String"/>
+    <entry name="subtractIntervals" type="String"/>
+    <entry name="savedElapsedTime" type="Int"/>
+    <entry name="wasRunning" type="Bool"/>
+  </group>
+
+</kcfg>

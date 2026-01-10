@@ -1,0 +1,25 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "erriour.me@gmail.com",
+                "Name": "Erriour"
+            }
+        ],
+        "Category": "Time",
+        "Description": "A customizable stopwatch widget with configurable colors, fonts, and time intervals",
+        "Description[ru]": "Настраиваемый виджет секундомера с конфигурируемыми цветами, шрифтами и временными интервалами",
+        "Icon": "chronometer",
+        "Id": "stopwatch",
+        "License": "GPL-3.0",
+        "Name": "Stopwatch",
+        "Name[ru]": "Секундомер",
+        "Version": "1.0",
+        "Website": ""
+    },
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-MainScript": "contents/ui/main.qml",
+    "X-Plasma-ConfigFile": "contents/config/config.qml",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,179 @@
+# Russian translations for stopwatch plasmoid
+# Copyright (C) 2024
+# This file is distributed under the same license as the stopwatch package.
+msgid ""
+msgstr ""
+"Project-Id-Version: stopwatch 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: contents/ui/configGeneral.qml:51
+msgid "Colors"
+msgstr "Цвета"
+
+#: contents/ui/configGeneral.qml:55
+msgid "Stopped color:"
+msgstr "Цвет остановки:"
+
+#: contents/ui/configGeneral.qml:78
+msgid "Running color:"
+msgstr "Цвет работы:"
+
+#: contents/ui/configGeneral.qml:101
+msgid "Paused color:"
+msgstr "Цвет паузы:"
+
+#: contents/ui/configGeneral.qml:125
+msgid "Appearance"
+msgstr "Внешний вид"
+
+#: contents/ui/configGeneral.qml:130
+msgid "Border radius:"
+msgstr "Радиус границы:"
+
+#: contents/ui/configGeneral.qml:139
+msgid "Font size:"
+msgstr "Размер шрифта:"
+
+#: contents/ui/configGeneral.qml:147
+msgid "Font family:"
+msgstr "Семейство шрифтов:"
+
+#: contents/ui/configGeneral.qml:165
+msgid "Font weight:"
+msgstr "Жирность шрифта:"
+
+#: contents/ui/configGeneral.qml
+msgid "Thin"
+msgstr "Тонкий"
+
+#: contents/ui/configGeneral.qml
+msgid "Light"
+msgstr "Светлый"
+
+#: contents/ui/configGeneral.qml
+msgid "Normal"
+msgstr "Обычный"
+
+#: contents/ui/configGeneral.qml
+msgid "Medium"
+msgstr "Средний"
+
+#: contents/ui/configGeneral.qml
+msgid "Demi Bold"
+msgstr "Полужирный"
+
+#: contents/ui/configGeneral.qml
+msgid "Bold"
+msgstr "Жирный"
+
+#: contents/ui/configGeneral.qml
+msgid "Extra Bold"
+msgstr "Очень жирный"
+
+#: contents/ui/configGeneral.qml
+msgid "Black"
+msgstr "Черный"
+
+#: contents/ui/configGeneral.qml:165
+msgid "Height:"
+msgstr "Высота:"
+
+#: contents/ui/configGeneral.qml:175
+msgid "Select stopped color"
+msgstr "Выбрать цвет остановки"
+
+#: contents/ui/configGeneral.qml:184
+msgid "Select running color"
+msgstr "Выбрать цвет работы"
+
+#: contents/ui/configGeneral.qml:193
+msgid "Select paused color"
+msgstr "Выбрать цвет паузы"
+
+#: contents/ui/configIntervals.qml:256
+msgid "Configure the time intervals for adding and subtracting time from the stopwatch. You can add, remove, or modify intervals."
+msgstr "Настройте временные интервалы для добавления и вычитания времени из секундомера. Вы можете добавлять, удалять или изменять интервалы."
+
+#: contents/ui/configIntervals.qml:266
+msgid "Add Time Intervals"
+msgstr "Интервалы добавления времени"
+
+#: contents/ui/configIntervals.qml:298
+msgid "Remove"
+msgstr "Удалить"
+
+#: contents/ui/configIntervals.qml:308
+msgid "Add Interval"
+msgstr "Добавить интервал"
+
+#: contents/ui/configIntervals.qml:322
+msgid "Subtract Time Intervals"
+msgstr "Интервалы вычитания времени"
+
+#: contents/ui/main.qml:39
+msgid "hour"
+msgstr "час"
+
+#: contents/ui/main.qml:39
+msgid "min"
+msgstr "мин"
+
+#: contents/ui/main.qml:39
+msgid "sec"
+msgstr "сек"
+
+#: contents/ui/main.qml:41
+msgid "min"
+msgstr "мин"
+
+#: contents/ui/main.qml:41
+msgid "sec"
+msgstr "сек"
+
+#: contents/ui/main.qml:43
+msgid "sec"
+msgstr "сек"
+
+#: contents/ui/main.qml:254
+msgid "Pause"
+msgstr "Пауза"
+
+#: contents/ui/main.qml:254
+msgid "Start"
+msgstr "Старт"
+
+#: contents/ui/main.qml:265
+msgid "Reset"
+msgstr "Сброс"
+
+#: contents/ui/main.qml:294
+msgid "Pause"
+msgstr "Пауза"
+
+#: contents/ui/main.qml:294
+msgid "Start"
+msgstr "Старт"
+
+#: contents/ui/main.qml:302
+msgid "Reset"
+msgstr "Сброс"
+
+#: contents/ui/main.qml:265
+msgid "Stopwatch - Running"
+msgstr "Статус: Запущен"
+
+#: contents/ui/main.qml:267
+msgid "Stopwatch - Paused"
+msgstr "Статус: На паузе"
+
+#: contents/ui/main.qml:269
+msgid "Stopwatch - Stopped"
+msgstr "Статус: Остановлен"
