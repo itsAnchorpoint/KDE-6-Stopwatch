@@ -11,11 +11,11 @@ A customizable stopwatch widget for KDE Plasma 6.
 - State persistence across system restarts
 - Dynamic width adjustment based on elapsed time
 
-## Screenshots
+![Stopwatch widget on panel](screenshots/stopwatch.png)
 
-![Stopwatch widget on panel](screenshots/panel.png)
+![Stopwatch configuration](screenshots/stopwatch_settings.png)
 
-![Stopwatch configuration](screenshots/config.png)
+![Stopwatch intervals configuration](screenshots/stopwatch_settings_intervals.png)
 
 ## Installation from KDE Store
 
