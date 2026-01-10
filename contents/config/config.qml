@@ -3,13 +3,13 @@ import org.kde.plasma.configuration 2.0
 
 ConfigModel {
     ConfigCategory {
-        name: i18n("General")
+        name: i18n( "General")
         icon: "configure"
         source: "../ui/configGeneral.qml"
     }
     
     ConfigCategory {
-        name: i18n("Time Intervals")
+        name: i18n( "Time Intervals")
         icon: "chronometer"
         source: "../ui/configIntervals.qml"
     }

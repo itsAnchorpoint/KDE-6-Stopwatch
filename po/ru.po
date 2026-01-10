@@ -98,6 +98,14 @@ msgstr "Выбрать цвет работы"
 msgid "Select paused color"
 msgstr "Выбрать цвет паузы"
 
+#: contents/config/config.qml:6
+msgid "General"
+msgstr "Общие"
+
+#: contents/config/config.qml:12
+msgid "Time Intervals"
+msgstr "Временные интервалы"
+
 #: contents/ui/configIntervals.qml:256
 msgid "Configure the time intervals for adding and subtracting time from the stopwatch. You can add, remove, or modify intervals."
 msgstr "Настройте временные интервалы для добавления и вычитания времени из секундомера. Вы можете добавлять, удалять или изменять интервалы."
@@ -118,62 +126,38 @@ msgstr "Добавить интервал"
 msgid "Subtract Time Intervals"
 msgstr "Интервалы вычитания времени"
 
-#: contents/ui/main.qml:39
+#: contents/ui/main.qml:56 contents/ui/main.qml:58 contents/ui/main.qml:60
 msgid "hour"
 msgstr "час"
 
-#: contents/ui/main.qml:39
+#: contents/ui/main.qml:56 contents/ui/main.qml:58 contents/ui/configIntervals.qml:239 contents/ui/configIntervals.qml:241
 msgid "min"
 msgstr "мин"
 
-#: contents/ui/main.qml:39
+#: contents/ui/main.qml:56 contents/ui/main.qml:58 contents/ui/main.qml:60 contents/ui/configIntervals.qml:239 contents/ui/configIntervals.qml:241 contents/ui/configIntervals.qml:243
 msgid "sec"
 msgstr "сек"
 
-#: contents/ui/main.qml:41
-msgid "min"
-msgstr "мин"
-
-#: contents/ui/main.qml:41
-msgid "sec"
-msgstr "сек"
-
-#: contents/ui/main.qml:43
-msgid "sec"
-msgstr "сек"
-
-#: contents/ui/main.qml:254
+#: contents/ui/main.qml:324 contents/ui/main.qml:364
 msgid "Pause"
 msgstr "Пауза"
 
-#: contents/ui/main.qml:254
+#: contents/ui/main.qml:324 contents/ui/main.qml:364
 msgid "Start"
 msgstr "Старт"
 
-#: contents/ui/main.qml:265
+#: contents/ui/main.qml:335 contents/ui/main.qml:372
 msgid "Reset"
 msgstr "Сброс"
-
-#: contents/ui/main.qml:294
-msgid "Pause"
-msgstr "Пауза"
-
-#: contents/ui/main.qml:294
-msgid "Start"
-msgstr "Старт"
-
-#: contents/ui/main.qml:302
-msgid "Reset"
-msgstr "Сброс"
-
-#: contents/ui/main.qml:265
-msgid "Stopwatch - Running"
-msgstr "Статус: Запущен"
 
 #: contents/ui/main.qml:267
-msgid "Stopwatch - Paused"
-msgstr "Статус: На паузе"
+msgid "Status: Running"
+msgstr "Статус: Запущен"
 
 #: contents/ui/main.qml:269
-msgid "Stopwatch - Stopped"
+msgid "Status: Paused"
+msgstr "Статус: На паузе"
+
+#: contents/ui/main.qml:271
+msgid "Status: Stopped"
 msgstr "Статус: Остановлен"

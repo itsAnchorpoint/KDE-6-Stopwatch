@@ -16,7 +16,7 @@
         "Name": "Stopwatch",
         "Name[ru]": "Секундомер",
         "Version": "1.0",
-        "Website": ""
+        "Website": "https://github.com/ErriourMe/KDE-6-Stopwatch"
     },
     "X-Plasma-API": "declarativeappletscript",
     "X-Plasma-MainScript": "contents/ui/main.qml",

@@ -272,6 +272,7 @@ PlasmoidItem {
                 }
             }
             subText: formatTime(root.elapsedTime)
+            active: true
         }
         
         MouseArea {
