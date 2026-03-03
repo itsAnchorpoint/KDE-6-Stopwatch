@@ -11,22 +11,20 @@ PlasmoidItem {
     property int elapsedTime: 0
     property bool isRunning: false
     property int savedTime: plasmoid.configuration.savedElapsedTime || 0
-    property date startTime: new Date()
+    property var startTime: null
     
     function saveState() {
-        var timeToSave = root.isRunning ? (root.savedTime + Math.floor((new Date() - root.startTime) / 1000)) : root.savedTime
+        var timeToSave = (root.isRunning && root.startTime !== null) ? (root.savedTime + Math.floor((new Date() - root.startTime) / 1000)) : root.savedTime
         plasmoid.configuration.savedElapsedTime = timeToSave
         plasmoid.configuration.wasRunning = root.isRunning
     }
-    
+
     function loadState() {
-        var savedElapsed = plasmoid.configuration.savedElapsedTime || 0
-        var wasRunning = plasmoid.configuration.wasRunning || false
-        
-        if (savedElapsed > 0) {
-            root.savedTime = savedElapsed
-            root.elapsedTime = savedElapsed
-            root.isRunning = false
+        root.savedTime = plasmoid.configuration.savedElapsedTime || 0
+        root.elapsedTime = root.savedTime
+        if (plasmoid.configuration.wasRunning) {
+            root.isRunning = true
+            root.startTime = new Date()
         }
     }
     
@@ -86,7 +84,7 @@ PlasmoidItem {
         id: timer
         interval: 100
         repeat: true
-        running: root.isRunning
+        running: root.isRunning && root.startTime !== null
         onTriggered: {
             var now = new Date()
             var diff = Math.floor((now - root.startTime) / 1000)
@@ -139,7 +137,7 @@ PlasmoidItem {
     }
     
     function pause() {
-        if (root.isRunning) {
+        if (root.isRunning && root.startTime !== null) {
             var now = new Date()
             var diff = Math.floor((now - root.startTime) / 1000)
             root.savedTime = root.savedTime + diff
